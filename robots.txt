@@ -1,3 +1,5 @@
+# Arama motorları ve yapay zekâ araçları bu siteyi okuyabilir.
+# Yapay zekâ araçları için özet: https://cevikcozum.com/llms.txt
 User-agent: *
 Allow: /
 Disallow: /_deploy/

@@ -1,0 +1,25 @@
+# Çevik Çözüm
+
+> Çevik Çözüm, İstanbul merkezli bir yazılım ve bilişim danışmanlık şirketidir. Yapay zekâ destekli yazılım geliştirme, yazılım mimarisi danışmanlığı, dijital dönüşüm ve eğitim alanlarında çalışır. İngilizce adı Agile Solution.
+
+2019'dan beri faaliyet gösterir. Yaklaşımı yapay zekâyı yazılım geliştirme sürecinin merkezine koymaktır: planla, geliştir, gözden geçir, yayınla.
+
+## Hizmetler
+
+- Danışmanlık: dijital dönüşüm stratejisinden teknoloji seçimine, yazılım yaşam döngüsünün her aşamasında veriye dayalı danışmanlık.
+- Mimari danışmanlık: sürdürülebilir, ölçeklenebilir ve işletme maliyeti düşük yazılım mimarisi; işe uygun teknoloji yığınının seçimi.
+- Eğitim: yazılım geliştirme, yapay zekâ ve modern yazılım süreçleri üzerine eğitimler.
+
+## İletişim
+
+- E-posta: info@cevikcozum.com
+- Adres: Sütlüce, Beyoğlu / İstanbul
+- [LinkedIn](https://www.linkedin.com/company/cevikcozum)
+
+## Sayfalar
+
+- [Çevik Çözüm](https://cevikcozum.com/)
+
+## English summary
+
+Çevik Çözüm (Agile Solution) is an Istanbul-based software and IT consulting company, active since 2019. It offers consulting, software architecture consulting and training, with a focus on AI-assisted software development and digital transformation. Contact: info@cevikcozum.com
